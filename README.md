@@ -24,11 +24,11 @@ The framework combines image and point-cloud features for camera-coordinate regr
 
 ## Release status
 
-**Code and pretrained checkpoints are being prepared for release.**
+The **nuScenes pretrained checkpoint** includes the DINOv2 image backbone. [Download weights (290 MB)](https://huggingface.co/Dh293/P2I-nuScenes/resolve/main/p2i_nuscenes.pth?download=true) · [Hugging Face model card](https://huggingface.co/Dh293/P2I-nuScenes)
 
-This repository currently serves as the project landing page. The release will include:
+The code release is in preparation and will include:
 
-- Model implementation and pretrained checkpoints
+- Model implementation
 - Environment setup and data preparation instructions
 - Training and evaluation instructions
 
