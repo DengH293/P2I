@@ -1,0 +1,6 @@
+# Core Python dependencies.
+# Install CUDA PyTorch and compiled extensions separately; see README.md.
+numpy==1.26.4
+scipy==1.15.3
+pillow==11.3.0
+timm==1.0.26

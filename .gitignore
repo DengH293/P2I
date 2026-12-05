@@ -1,0 +1,44 @@
+# Python and development caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime output and external assets
+/data/
+/checkpoints/
+/runs/
+/outputs/
+/wandb/
+/lightning_logs/
+*.log
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Keep datasets/ (source), assets/ and results/ eligible for version control.
+# Review files and repository history before publication; ignore rules alone
+# do not remove files that have already been tracked.
+
+# Pretrained backbone weights and local temporary files
+*.bin
+*.tmp
