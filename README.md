@@ -9,7 +9,6 @@ Yuanxiao Ma<sup>2</sup>, Sisi Li<sup>1</sup>, Zhiqiang Tian<sup>1</sup>, Shaoyi 
 
 <sup>1</sup> Xi'an Jiaotong University &nbsp;&nbsp; <sup>2</sup> China Mobile
 
-<a href="https://openreview.net/forum?id=vm3afPOLqE"><img src="https://img.shields.io/badge/Paper-OpenReview-b31b1b" alt="Paper on OpenReview"></a>
 <a href="https://arxiv.org/abs/2612.14862"><img src="https://img.shields.io/badge/arXiv-2612.14862-b31b1b" alt="arXiv:2612.14862"></a>
 <a href="https://dengh293.github.io/p2i-project-page/"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
 
